@@ -104,7 +104,7 @@ RUN <<EOF
 	echo "**** Add Python Packages ****"
 	pip install yamale --break-system-packages
 	echo "**** Add pnpm ****"
-	npm add --global pnpm@${PNPM_VERSION}
+	npm add --global --allow-scripts=pnpm pnpm@${PNPM_VERSION}
 	echo "**** Add s6 overlay ****"
 	curl -sSfL -o s6-overlay-noarch.tar.xz "https://github.com/just-containers/s6-overlay/releases/download/v${OVERLAY_VERSION}/s6-overlay-noarch.tar.xz"
 	curl -sSfL -o s6-overlay.tar.xz "https://github.com/just-containers/s6-overlay/releases/download/v${OVERLAY_VERSION}/s6-overlay-${ARCH_ALT}.tar.xz"
