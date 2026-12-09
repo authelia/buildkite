@@ -149,6 +149,7 @@ In this instance `PUID=1000` and `PGID=1000`, to find yours use `id user` as bel
 ```
 
 ## Version
+- **09/12/2026:** Update buildkite agent (v4.18.0), helm (v4.3.3), kubectl (v1.37.4) and pnpm (v12.28.0)
 - **07/12/2026:** Update buildkite agent (v4.16.0), gh (v2.106.1), goreleaser (v2.20.5), helm (v3.22.2), pnpm (v12.26.0), shellcheck (v0.12.0) and typos (v1.53.0)
 - **01/12/2026:** Update buildkite agent (v4.14.0) and pnpm (v12.25.1)
 - **27/11/2026:** Update buildkite agent (v4.13.0), gh (v2.106.0), kubectl (v1.37.3) and pnpm (v12.23.0)
